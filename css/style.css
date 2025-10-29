@@ -1,0 +1,494 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/*---------------------SECTION 1--------------------*/
+.mainsection{
+    height: 100vh;
+    width: 100%;
+    background-color: bisque;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    height: 20px;
+    width: 150px;
+    margin: 10px;
+    margin-left: 20px;
+}
+.logo :hover{
+    cursor: pointer;
+    transform:scale(1,1);
+
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin: 10px;
+    margin-right: 20px;
+    gap: 20px;
+    align-items: center;
+    margin-left: 200px;
+   
+}
+.nav-links li{
+    margin-right: 40px;
+    list-style: none;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+.nav-links li :hover{
+    color: rgb(229, 144, 112);
+    border-bottom: 2px solid rgb(219, 104, 62);
+
+}
+.navbar .btn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    margin-right: 100px;
+    margin-top: 10px;
+
+}
+.navbar .btn:hover{
+    background-color: seashell;
+    color: orangered;
+    border: 2px solid orangered;
+    border-radius: 10px;
+}
+.hero-section{
+    display: flex;
+    
+    
+    
+}
+.hero-text{
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+    margin-top: 100px;
+    width: 500px;
+
+}
+.hero-text h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+
+}
+.hero-text p{
+    font-size: 20px;
+    color: gray;
+    margin-bottom: 20PX;
+
+}
+.hero-text .btnhero{
+    padding: 10px 20px;
+    border: 2px solid rgb(230, 124, 86);
+    color:rgb(230, 124, 86) ;
+    border-radius: 10px;
+    background-color: bisque;
+    font-weight: bold;
+    font-size: 18px;
+
+
+}
+.btnhero:hover{
+    color: white;
+    background-color: rgb(230, 124, 86);
+    border: white;
+}
+.hero-img{
+    width: 400px;
+    height: 400px;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.hero-img img{
+    width: 100%;
+    height: 100%;
+}
+.hero-logos{
+    display: flex;
+
+}
+.hero-logos{
+    display: flex;
+    margin-top: 20px;
+
+}
+.logo-imgs img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: -10px;
+    border: 2px solid white;
+    
+
+}
+.hero-logos p{
+    margin-left: 20px;
+    color: black;
+     margin-top: 10px;
+}
+.hero-logos p span{
+    font-weight: bold;
+    color: coral;
+   
+}
+/*---------------------SECTION 2--------------------*/
+
+.section2 .text{
+    margin-left:100px;
+    
+
+}
+.section2 .text h5{
+    color:coral;
+    font-weight: bold;
+    padding-top: 50px;
+
+}
+.text h2{
+    margin-top: 20px;
+    font-size: 30px;
+}
+.part2{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 100px;
+    
+
+}
+.part2-text{
+    margin-top: 150px;
+}
+.part2-text h2{
+    font-size: 70px;
+    color:rgba(128, 128, 128, 0.655);
+    margin-bottom: 10px;
+
+
+}
+.part2-text h4{
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+.part2-text p{
+    color:gray;
+    line-height: 2;
+}
+.part2-img{
+    height: 600px;
+    width: 300px;
+    margin-left: 200px;
+   
+
+    
+}
+
+.part2-img img{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.part3{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 100px;
+    
+
+}
+.part3-text{
+    margin-top: 150px;
+}
+.part3-text h2{
+    font-size: 70px;
+    color:rgba(128, 128, 128, 0.655);
+    margin-bottom: 10px;
+
+
+}
+.part3-text h4{
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+.part3-text p{
+    color:gray;
+    line-height: 2;
+}
+.part3-img{
+    height: 600px;
+    width: 300px;
+    margin-right: 150px;
+    margin-left: 100px;
+
+    
+}
+.part3-img img{
+    width: 100%;
+    height: 100%;
+}
+.part4{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 100px;
+    
+
+}
+.part4-text{
+    margin-top: 150px;
+}
+.part4-text h2{
+    font-size: 70px;
+    color:rgba(128, 128, 128, 0.655);
+    margin-bottom: 10px;
+
+
+}
+.part4-text h4{
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+.part4-text p{
+    color:gray;
+    line-height: 2;
+}
+.part4-img{
+    height: 600px;
+    width: 300px;
+    margin-left: 200px;
+
+    
+}
+.part4-img img{
+    width: 100%;
+    height: 100%;
+}
+/*---------------------SECTION 3--------------------*/
+.section3 {
+    margin-top: 100px;
+    padding-bottom: 20px;
+
+}
+.section3 h5{
+    color: rgb(244, 106, 78);
+    text-align: center;
+}
+.section3 h2{
+    text-align: center;
+    font-size: 50px;
+}
+.meals{
+    display: flex;
+    margin-top: 50px;
+    gap: 40px;
+    justify-content: center;
+}
+/*---------------------MEAL2--------------------*/
+.meals .meal1{
+    width:250px ;
+    border-radius: 10px;
+    background-color: white;
+
+
+
+}
+.meal1 .text{
+   margin-top: 20px;
+   margin-left: 30px;
+}
+.meal1 .text h3{
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+}
+.meal1 .text p{
+    line-height: 2;
+}
+.meal1 .text p span{
+    font-weight: bold;
+}
+.meal1 .text p i{
+    color: rgb(241, 127, 45);
+    margin-right: 5px;
+    font-size: 18px;
+
+} 
+.meals .meal1 img{
+    width:100% ;
+    border-radius: 10px 10px 0 0;
+   
+
+
+}
+/*---------------------MEAL2--------------------*/
+
+.meals .meal2{
+    width:250px ;
+    border-radius: 10px;
+    background-color: white;
+
+
+
+}
+.meal2 .text{
+   margin-top: 20px;
+   margin-left: 30px;
+}
+.meal2 .text h3{
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+}
+.meal2 .text p{
+    line-height: 2;
+}
+.meal2 .text p span{
+    font-weight: bold;
+}
+.meal2 .text p i{
+    color: rgb(241, 127, 45);
+    margin-right: 5px;
+    font-size: 18px;
+
+} 
+.meals .meal2 img{
+    width:100% ;
+    border-radius: 10px 10px 0 0;
+   
+
+
+}
+/*---------------------MEAL3--------------------*/
+.meals .meal3{
+    width:250px ;
+    border-radius: 10px;
+    background-color: white;
+
+
+
+}
+.meal3 .text{
+   margin-top: 20px;
+   margin-left: 30px;
+}
+.meal3 .text h3{
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+}
+.meal3 .text p{
+    line-height: 2;
+}
+.meal3 .text p span{
+    font-weight: bold;
+}
+.meal3 .text p i{
+    color: rgb(241, 127, 45);
+    margin-right: 5px;
+    font-size: 18px;
+
+} 
+.meals .meal3 img{
+    width:100% ;
+    border-radius: 10px 10px 0 0;
+   
+
+
+}
+.s2s3{
+    background-color: aliceblue;
+
+}/*---------------------SECTION 4--------------------*/
+.section4{
+    display: flex;
+    padding-top: 100px;
+    background-color: antiquewhite;
+}
+.section4 .text{
+    padding-left: 50px;
+    
+
+}
+.section4 .text h5{
+    color:coral;
+
+    
+}
+.section4 .text h2{
+    margin-top: 10px;
+    font-size: 40px;
+    
+}
+.section4 .text .clinets{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    margin-top: 40px;
+}
+.client img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+}
+.client p{
+    line-height: 2;
+    margin-top: 5px;
+    margin-bottom: 5px;
+
+}
+
+.gall1{
+    display: flex;
+}
+.gall1 img{
+    width:150px ;
+    height: 150px;
+    margin: 5px;
+}
+.gallery{
+    margin-left: 150px;
+    margin-top: 10px;
+    margin-right: 50px;
+}
+.bottombar{
+    background-color: aliceblue;
+    padding: 100px;
+    display: flex;
+    gap: 20px;
+}
+.bottombar div {
+    width: 200px;
+    height: auto;
+
+}
+.bottombar div img{
+    width: 150px;
+    margin-bottom: 10px;
+}
+.bottombar div h2{
+    margin-bottom: 10px;
+}
+.bottombar div p{
+    color: rgb(99, 97, 97);
+    line-height: 2;
+    
+}
+
+
+
